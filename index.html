@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion de Parking Intelligent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Système de Gestion de Parking Intelligent</h1>
+        
+        <div class="dashboard">
+            <div class="stat-card">
+                <h3>Places Totales</h3>
+                <div class="value" id="totalSlots">5</div>
+            </div>
+            <div class="stat-card">
+                <h3>Places Disponibles</h3>
+                <div class="value" id="availableSlots">5</div>
+            </div>
+            <div class="stat-card">
+                <h3>Places Occupées</h3>
+                <div class="value" id="occupiedSlots">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Revenus du jour</h3>
+                <div class="value" id="totalRevenue">0 MAD</div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="card">
+                <h2>Entrée Véhicule</h2>
+                <div id="message" class="message"></div>
+                <form id="vehicleForm">
+                    <div class="form-group">
+                        <label for="plateNumber">Immatriculation</label>
+                        <input type="text" id="plateNumber" placeholder="Ex: 123-ABC" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="vehicleType">Type de véhicule</label>
+                        <select id="vehicleType" required>
+                            <option value="">Sélectionner...</option>
+                            <option value="voiture">Voiture</option>
+                            <option value="moto">Moto</option>
+                            <option value="camion">Camion</option>
+                        </select>
+                    </div>
+                    <button type="submit">Enregistrer l'entrée</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Véhicules Stationnés</h2>
+                <div class="vehicle-list" id="vehicleList">
+                    <p style="text-align: center; color: #999; padding: 20px;">Aucun véhicule stationné</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Plan du Parking</h2>
+            <div class="parking-slots" id="parkingSlots"></div>
+        </div>
+    </div>
+
+    <script src="script.js">
+       
+    </script>
+</body>
+</html>
